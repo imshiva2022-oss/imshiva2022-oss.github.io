@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Portfolio | Graphic & Motion Designer</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom smooth scroll behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-sans">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-wider uppercase text-purple-500">Your Name</a>
+            <div class="space-x-6 text-sm font-medium">
+                <a href="#work" class="hover:text-purple-400 transition">Work</a>
+                <a href="#about" class="hover:text-purple-400 transition">About</a>
+                <a href="#contact" class="hover:text-purple-400 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="min-h-screen flex flex-col justify-center items-center px-6 text-center pt-20">
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-4 bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 bg-clip-text text-transparent">
+            Graphic & Motion Designer
+        </h1>
+        <p class="text-zinc-400 text-lg md:text-xl max-w-2xl mb-8">
+            Breathing life into static designs through dynamic animation, precise typography, and compelling visual storytelling.
+        </p>
+        <div class="flex gap-4">
+            <a href="#work" class="bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-full font-medium transition duration-300">
+                View My Work
+            </a>
+            <a href="#contact" class="border border-zinc-700 hover:border-zinc-500 text-zinc-300 px-6 py-3 rounded-full font-medium transition duration-300">
+                Get In Touch
+            </a>
+        </div>
+    </header>
+
+    <!-- Portfolio Section -->
+    <section id="work" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Featured Projects</h2>
+            <div class="w-16 h-1 bg-purple-500 mx-auto mb-8"></div>
+            
+            <!-- Filters -->
+            <div class="flex justify-center gap-4 text-sm font-semibold">
+                <button onclick="filterSelection('all')" class="filter-btn active-btn px-4 py-2 rounded-md bg-purple-600 text-white">All</button>
+                <button onclick="filterSelection('motion')" class="filter-btn px-4 py-2 rounded-md bg-zinc-800 text-zinc-400 hover:bg-zinc-700 hover:text-white transition">Motion Graphics</button>
+                <button onclick="filterSelection('graphics')" class="filter-btn px-4 py-2 rounded-md bg-zinc-800 text-zinc-400 hover:bg-zinc-700 hover:text-white transition">Graphic Design</button>
+            </div>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="grid md:grid-cols-2 gap-8">
+            
+            <!-- Motion Project 1 -->
+            <div class="portfolio-item motion bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden group">
+                <div class="aspect-video bg-zinc-950 relative overflow-hidden">
+                    <!-- Replace with your YouTube/Vimeo Embed or hosted video link -->
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Motion Project" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-semibold uppercase text-purple-400 tracking-wider">Motion Graphics</span>
+                    <h3 class="text-xl font-bold mt-2">Brand Identity Reel</h3>
+                    <p class="text-zinc-400 text-sm mt-2">A compilation of logo animations, title sequences, and kinetic typography developed for corporate clients.</p>
+                </div>
+            </div>
+
+            <!-- Graphic Design Project 1 -->
+            <div class="portfolio-item graphics bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden group">
+                <div class="aspect-video bg-zinc-950 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80" alt="Graphic Design Project" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-semibold uppercase text-pink-400 tracking-wider">Graphic Design</span>
+                    <h3 class="text-xl font-bold mt-2">Editorial Layout & Poster Series</h3>
+                    <p class="text-zinc-400 text-sm mt-2">A conceptual poster design project focusing on minimalist grid structures and brutalist design aesthetics.</p>
+                </div>
+            </div>
+
+            <!-- Motion Project 2 -->
+            <div class="portfolio-item motion bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden group">
+                <div class="aspect-video bg-zinc-950 relative overflow-hidden">
+                    <!-- Example using a direct HTML5 Video element (best for short looped loops/GIFs) -->
+                    <video class="w-full h-full object-cover" autoplay loop muted playsinline>
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-abstract-laser-lights-background-31713-large.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-semibold uppercase text-purple-400 tracking-wider">Motion Graphics</span>
+                    <h3 class="text-xl font-bold mt-2">3D Loop Animation</h3>
+                    <p class="text-zinc-400 text-sm mt-2">An abstract exploration of form and light using Cinema 4D and Redshift renderer, post-processed in After Effects.</p>
+                </div>
+            </div>
+
+            <!-- Graphic Design Project 2 -->
+            <div class="portfolio-item graphics bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden group">
+                <div class="aspect-video bg-zinc-950 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80" alt="Graphic Design Project" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-semibold uppercase text-pink-400 tracking-wider">Graphic Design</span>
+                    <h3 class="text-xl font-bold mt-2">Modern Brand Identity System</h3>
+                    <p class="text-zinc-400 text-sm mt-2">Comprehensive visual guidelines, logo variations, and style guides developed for an emerging tech startup.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-zinc-900 py-24 px-6 border-y border-zinc-800">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="w-48 h-48 rounded-full overflow-hidden flex-shrink-0 bg-gradient-to-r from-purple-500 to-pink-500 p-1">
+                <!-- Replace with your actual headshot image -->
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80" alt="Profile" class="w-full h-full object-cover rounded-full">
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold mb-4">About Me</h2>
+                <p class="text-zinc-300 leading-relaxed mb-6">
+                    I am a designer with over [X] years of experience shaping brand stories. I bridge the gap between static design systems and cinematic movement, bringing visuals to life for websites, commercials, and social media.
+                </p>
+                <div class="flex flex-wrap gap-2 text-xs font-semibold">
+                    <span class="bg-zinc-800 text-zinc-300 px-3 py-1 rounded-full">After Effects</span>
+                    <span class="bg-zinc-800 text-zinc-300 px-3 py-1 rounded-full">Premiere Pro</span>
+                    <span class="bg-zinc-800 text-zinc-300 px-3 py-1 rounded-full">Photoshop</span>
+                    <span class="bg-zinc-800 text-zinc-300 px-3 py-1 rounded-full">Illustrator</span>
+                    <span class="bg-zinc-800 text-zinc-300 px-3 py-1 rounded-full">Figma</span>
+                    <span class="bg-zinc-800 text-zinc-300 px-3 py-1 rounded-full">Cinema 4D</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 max-w-xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-4">Let's Work Together</h2>
+        <p class="text-zinc-400 mb-8">Ready to bring your vision to life? Get in touch for freelance opportunities, collaborations, or job inquiries.</p>
+        
+        <!-- Free Contact Form (uses Formspree for handling submissions without a backend) -->
+        <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="space-y-4">
+            <input type="text" name="name" placeholder="Your Name" required class="w-full px-4 py-3 bg-zinc-900 border border-zinc-800 rounded-lg text-zinc-100 placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-purple-500">
+            <input type="email" name="email" placeholder="Your Email Address" required class="w-full px-4 py-3 bg-zinc-900 border border-zinc-800 rounded-lg text-zinc-100 placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-purple-500">
+            <textarea name="message" rows="4" placeholder="Your Message" required class="w-full px-4 py-3 bg-zinc-900 border border-zinc-800 rounded-lg text-zinc-100 placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-purple-500"></textarea>
+            <button type="submit" class="w-full bg-purple-600 hover:bg-purple-700 text-white font-medium py-3 rounded-lg transition duration-300">
+                Send Message
+            </button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-800 py-8 px-6 text-center text-xs text-zinc-500">
+        <p>© 2026 Your Name. All rights reserved.</p>
+    </footer>
+
+    <!-- Filter Script -->
+    <script>
+        function filterSelection(category) {
+            const items = document.querySelectorAll('.portfolio-item');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-purple-600', 'text-white');
+                btn.classList.add('bg-zinc-800', 'text-zinc-400');
+            });
+
+            event.target.classList.remove('bg-zinc-800', 'text-zinc-400');
+            event.target.classList.add('bg-purple-600', 'text-white');
+
+            items.forEach(item => {
+                if (category === 'all') {
+                    item.classList.remove('hidden');
+                } else {
+                    if (item.classList.contains(category)) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>
